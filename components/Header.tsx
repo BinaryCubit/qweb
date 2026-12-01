@@ -60,7 +60,7 @@ export default function Header() {
           <div className="hidden lg:flex items-center gap-8 font-bold text-[#1B3B5A] text-[11px] tracking-widest">
             {[
               { href: "/products", label: "PRODUCTS" },
-              { href: "/programs", label: "PROGRAMS" },
+              { href: "/Trainings", label: "PROGRAMS" },
               { href: "/campus-collab", label: "CAMPUS COLLAB" },
               { href: "/hire-from-us", label: "HIRE PROFESSIONALS" },
               { href: "/quantum", label: "QUANTUM COMPUTING" },
