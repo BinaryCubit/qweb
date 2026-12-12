@@ -48,7 +48,7 @@ export default async function CourseDetailsPage({
     <Header/>
       <section className="bg-blue-950 px-6 py-20 text-white">
         <div className="mx-auto max-w-7xl">
-          <Link href="/courses" className="text-sm text-blue-200 hover:text-white">
+          <Link href="/online-programs" className="text-sm text-blue-200 hover:text-white">
             ← All Programs
           </Link>
 
