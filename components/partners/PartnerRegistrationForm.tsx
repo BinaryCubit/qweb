@@ -110,6 +110,7 @@ export default function PartnerRegistrationForm() {
       setForm(initialForm);
   
     } catch (error) {
+        console.log(error)
       setError(
         error instanceof Error
           ? error.message
@@ -145,7 +146,7 @@ export default function PartnerRegistrationForm() {
           </p>
         </div>
 
-        <form onSubmit={handleSubmit} className="p-6 md:p-12">
+        <form onSubmit={handleSubmit} method="POST" className="p-6 md:p-12">
 
           {/* PERSONAL INFORMATION */}
           <div className="mb-10">
