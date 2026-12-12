@@ -7,6 +7,7 @@ import logo from '@/public/logo.png'
 import { label } from "framer-motion/client";
 import { Button } from "./ui/button";
 import { loadGetInitialProps } from "next/dist/shared/lib/utils";
+import Link from "next/link";
 
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -80,7 +81,8 @@ export default function Header() {
 
           </div>
 
-          <Button variant={"outline"} size={"lg"}>Become A Partner</Button>
+          <Link href={"/become-a-partner"}>
+          <Button variant={"outline"} size={"lg"}>Become A Partner</Button></Link>
 
           {/* Actions */}
           <div className="flex items-center gap-4">
