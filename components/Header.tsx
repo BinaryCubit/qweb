@@ -4,6 +4,7 @@ import { useState, useEffect } from "react";
 import Image from "next/image";
 import { Facebook, Instagram, Linkedin, X, Menu } from "lucide-react";
 import logo from '@/public/logo.png'
+import { label } from "framer-motion/client";
 
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -60,7 +61,8 @@ export default function Header() {
           <div className="hidden lg:flex items-center gap-8 font-bold text-[#1B3B5A] text-[11px] tracking-widest">
             {[
               { href: "/products", label: "PRODUCTS" },
-              { href: "/Trainings", label: "PROGRAMS" },
+              { href: "/programs", label: "PROGRAMS" },
+              {href:"/online-programs", label:"Online Training"},
               { href: "/campus-collab", label: "CAMPUS COLLAB" },
               { href: "/hire-from-us", label: "HIRE PROFESSIONALS" },
               { href: "/quantum", label: "QUANTUM COMPUTING" },
