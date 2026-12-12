@@ -24,7 +24,7 @@ export default function Header() {
     <header className="lg:sticky lg:top-0 lg:z-[100] transition-all duration-300" id="main-header">
       {/* Top Bar */}
       <div className="bg-[#1B3B5A] border-b border-white/5 text-white text-[10px] md:text-xs py-2.5 px-6">
-        <div className="max-w-7xl mx-auto w-full flex justify-between items-center">
+        <div className="min-w-7xl mx-auto w-full flex justify-between items-center">
           <div className="flex items-center gap-5">
             <a href="tel:+918000886594" className="flex items-center gap-2 hover:text-[#7FB8E1] transition-colors">
               <span className="opacity-70">📞</span> +91 9183333734
