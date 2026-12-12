@@ -5,6 +5,8 @@ import Image from "next/image";
 import { Facebook, Instagram, Linkedin, X, Menu } from "lucide-react";
 import logo from '@/public/logo.png'
 import { label } from "framer-motion/client";
+import { Button } from "./ui/button";
+import { loadGetInitialProps } from "next/dist/shared/lib/utils";
 
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -78,6 +80,8 @@ export default function Header() {
 
           </div>
 
+          <Button variant={"outline"} size={"lg"}>Become A Partner</Button>
+
           {/* Actions */}
           <div className="flex items-center gap-4">
            
@@ -119,12 +123,15 @@ export default function Header() {
             {/* Sidebar Links */}
             <div className="flex flex-col gap-8">
               {[
+                { href: "/products", label: "PRODUCTS" },
                 { href: "/programs", label: "PROGRAMS" },
+                {href:"/online-programs", label:"Online Training"},
                 { href: "/campus-collab", label: "CAMPUS COLLAB" },
-                { href: "/outcomes", label: "OUTCOMES" },
+                { href: "/hire-from-us", label: "HIRE PROFESSIONALS" },
+                { href: "/quantum", label: "QUANTUM COMPUTING" },
+                { href: "/gallery", label: "OUR GLIMPSE" },
                 { href: "/faq", label: "FAQ" },
                 { href: "/about-us", label: "ABOUT US" },
-
               ].map((item) => (
                 <a
                   key={item.href}
