@@ -26,11 +26,11 @@ export default function Header() {
       <div className="bg-[#1B3B5A] border-b border-white/5 text-white text-[10px] md:text-xs py-2.5 px-6">
         <div className="max-w-7xl mx-auto w-full flex justify-between items-center">
           <div className="flex items-center gap-5">
-            <a href="tel:+918000886594" className="flex items-center gap-2 hover:text-[#7FB8E1] transition-colors">
+            <a href="tel:+919183333734" className="flex items-center gap-2 hover:text-[#7FB8E1] transition-colors">
               <span className="opacity-70">📞</span> +91 9183333734
             </a>
             <a href="mailto:info@qubinaire.com" className="hidden md:flex items-center gap-2 hover:text-[#7FB8E1] transition-colors border-l border-white/10 pl-5">
-              <span className="opacity-70">✉️</span> bd@qubinaire.co.in
+              <span className="opacity-70">✉️</span> info@qubinaire.co.in
             </a>
             <span className="hidden lg:flex items-center gap-2 border-l border-white/10 pl-5 text-[#7FB8E1] font-bold">
               🎓 2000+ Alumni Placed
