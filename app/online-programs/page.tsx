@@ -9,10 +9,13 @@ import {
   Laptop,
   Target
 } from "lucide-react";
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
 
 export default function HomePage() {
   return (
     <>
+    <Header/>
       <section className="bg-blue-950 px-6 py-24 text-white">
         <div className="mx-auto grid max-w-7xl items-center gap-12 md:grid-cols-2">
           <div>
@@ -119,6 +122,7 @@ export default function HomePage() {
           </Link>
         </div>
       </section>
+      <Footer/>
     </>
   );
 }
