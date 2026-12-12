@@ -47,7 +47,7 @@ export default function CourseCard({ course }: { course: Course }) {
         </p>
 
         <Link
-          href={`/courses/${course.slug}`}
+          href={`/online-programs/${course.slug}`}
           className="flex w-full items-center justify-center gap-2 rounded-lg bg-blue-950 px-5 py-3 font-semibold text-white hover:bg-orange-500"
         >
           View Program <ArrowRight size={18} />
