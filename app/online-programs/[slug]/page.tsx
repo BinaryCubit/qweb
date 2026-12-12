@@ -7,6 +7,8 @@ import LearningOutcomes from "@/components/courses/LearningOutcomes";
 import FAQ from "@/components/courses/FAQ";
 import PricingCard from "@/components/courses/PricingCard";
 import Link from "next/link";
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
 
 export function generateStaticParams() {
   return courses.map((course) => ({
@@ -43,6 +45,7 @@ export default async function CourseDetailsPage({
 
   return (
     <>
+    <Header/>
       <section className="bg-blue-950 px-6 py-20 text-white">
         <div className="mx-auto max-w-7xl">
           <Link href="/courses" className="text-sm text-blue-200 hover:text-white">
@@ -104,6 +107,7 @@ export default async function CourseDetailsPage({
           </aside>
         </div>
       </section>
+      <Footer/>
     </>
   );
 }
