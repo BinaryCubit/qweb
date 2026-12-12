@@ -81,8 +81,9 @@ export default function Header() {
 
           </div>
 
-          <Link href={"/become-a-partner"}>
-          <Button variant={"outline"} size={"lg"}>Become A Partner</Button></Link>
+          <Link href="/become-a-partner">
+              <Button variant={"outline"} size={"lg"}>Become A Partner</Button>
+          </Link>
 
           {/* Actions */}
           <div className="flex items-center gap-4">
