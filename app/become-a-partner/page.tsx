@@ -2,6 +2,8 @@
 import PartnerHero from "@/components/partners/PartnerHero";
 import PartnerBenefits from "@/components/partners/PartnerBenefits";
 import PartnerRegistrationForm from "@/components/partners/PartnerRegistrationForm";
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
 
 export const metadata = {
   title: "Become a Partner | Qubinaire",
@@ -12,6 +14,7 @@ export const metadata = {
 export default function BecomePartnerPage() {
   return (
     <>
+    <Header/>
       <PartnerHero />
       <PartnerBenefits />
       <PartnerRegistrationForm />
@@ -29,6 +32,7 @@ export default function BecomePartnerPage() {
           </p>
         </div>
       </section>
+      <Footer/>
     </>
   );
 }
