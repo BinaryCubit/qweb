@@ -56,67 +56,70 @@ export default function PartnerRegistrationForm() {
     }));
   }
 
+
   async function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
-
+  
     setError("");
     setMessage("");
-
+  
     if (!/^[6-9]\d{9}$/.test(form.mobile)) {
-      setError("Please enter a valid 10-digit Indian mobile number.");
+      setError("Enter a valid 10-digit mobile number.");
       return;
     }
-
+  
     if (form.contactMobile &&
         !/^[6-9]\d{9}$/.test(form.contactMobile)) {
-      setError("Please enter a valid alternate contact mobile number.");
+      setError("Enter a valid alternate mobile number.");
       return;
     }
-
+  
     if (!/^\d{6}$/.test(form.pinCode)) {
-      setError("Please enter a valid 6-digit PIN code.");
+      setError("Enter a valid 6-digit PIN code.");
       return;
     }
-
+  
     if (!form.consent) {
       setError("Please accept the consent declaration.");
       return;
     }
-
+  
     setLoading(true);
-
+  
     try {
       const response = await fetch("/api/partner-enquiries", {
         method: "POST",
         headers: {
-          "Content-Type": "application/json"
+          "Content-Type": "application/json",
         },
-        body: JSON.stringify(form)
+        body: JSON.stringify(form),
       });
-
+  
       const result = await response.json();
-
-      if (!response.ok) {
+  
+      if (!response.ok || !result.success) {
         throw new Error(
-          result.message || "Unable to submit registration."
+          result.message || "Registration failed."
         );
       }
-
+  
       setMessage(
-        "Your partner registration has been submitted successfully."
+        `Registration successful! Reference ID: ${result.id}`
       );
+  
       setForm(initialForm);
-    } catch (err) {
+  
+    } catch (error) {
       setError(
-        err instanceof Error
-          ? err.message
-          : "Something went wrong. Please try again."
+        error instanceof Error
+          ? error.message
+          : "Something went wrong."
       );
     } finally {
       setLoading(false);
     }
   }
-
+  
   return (
     <section
       id="partner-registration"
