@@ -362,7 +362,7 @@ export default function PricingComparisonPage() {
 
           {/* BRAND LOGO */}
 
-          <div className="relative z-10 mb-6 flex items-center">
+          {/* <div className="relative z-10 mb-6 flex items-center">
             <div className="flex items-center gap-3">
               <div className="flex h-14 w-14 items-center justify-center rounded-xl bg-[#103D78] text-white">
                 <Code2 size={38} />
@@ -378,7 +378,7 @@ export default function PricingComparisonPage() {
                 </p>
               </div>
             </div>
-          </div>
+          </div> */}
 
           {/* HERO TEXT */}
 
