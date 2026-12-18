@@ -87,6 +87,7 @@ export default function PartnerRegistrationForm() {
     setLoading(true);
   
     try {
+      console.log(form)
       const response = await fetch("/api/partner-enquiries", {
         method: "POST",
         headers: {
