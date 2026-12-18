@@ -50,7 +50,7 @@ export default async function ProgramsPage() {
                   <img src={c.thumbnail} alt={c.title} className=" bg-[#F8F9FF] rounded-2xl flex items-center justify-center text-3xl mb-8" />
                   <h3 className="text-2xl font-bold text-[#1B3B5A] mb-2">{c.title}</h3>
                   <p className="text-[10px] font-bold text-[#3B7EBB] uppercase tracking-widest mb-6">{c.duration}</p>
-                  <p className="text-xl line-through decoration-red-500 text-gray-500">c.price</p><p className="text-xl  decoration-green-500 text-gray-500">c.salePrice</p>
+                  <p className="text-xl line-through decoration-red-500 text-gray-500">{c.price}</p><p className="text-xl  decoration-green-500 text-gray-500">{c.salePrice}</p>
                   <ul className="space-y-4 mb-10 text-sm font-medium">
                     {c.highlights.map((f: any, id: any) => (<li key={id} className="flex items-center gap-2"><span className="text-[#3B7EBB]">✔</span> {f.children[0].text}</li>))}
                   </ul>
