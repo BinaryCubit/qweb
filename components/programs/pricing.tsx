@@ -498,7 +498,7 @@ export default function PricingComparisonPage() {
           FOOTER
       ===================================== */}
 
-      <footer className="bg-[#10234F] px-5 py-5 text-center text-white">
+      {/* <footer className="bg-[#10234F] px-5 py-5 text-center text-white">
         <p className="text-sm font-bold">
           Qubinaire Services Pvt. Ltd.
         </p>
@@ -510,7 +510,7 @@ export default function PricingComparisonPage() {
         <p className="mt-2 text-xs text-blue-200">
           Website: www.qubinaire.co.in
         </p>
-      </footer>
+      </footer> */}
     </main>
   );
 }
