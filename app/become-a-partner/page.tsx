@@ -17,7 +17,7 @@ export default function BecomePartnerPage() {
     <Header/>
       <PartnerHero />
       <PartnerBenefits />
-      <PartnerRegistrationForm />
+      {/* <PartnerRegistrationForm /> */}
 
       <section className="bg-white px-6 py-16 text-center">
         <div className="mx-auto max-w-3xl">
